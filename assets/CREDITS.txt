@@ -1,0 +1,21 @@
+Recursos de terceros usados en Saco de Estrés (Modo Fuga)
+Todos tienen licencia CC0 (dominio público). No se requiere atribución, pero se agradece.
+
+Modelos 3D
+- RobotExpressive: Tomás Laulhé (Quaternius), CC0. Copia de los ejemplos de three.js.
+- Eye Bot (robot_eye.glb): Quaternius, CC0, OpenGameArt.
+- Armas (pistol_1, shotgun_1, submachinegun_1, assaultrifle_1, sniperrifle_1, bullpup_1): Ultimate Gun Pack, Quaternius, CC0, OpenGameArt ("Low poly guns pack").
+- Exterior Aircon Unit y Propane Tank: Poly Haven, CC0.
+
+Texturas (Poly Haven, CC0)
+- concrete_wall_003, concrete_floor_worn_001, rusty_metal_02, red_brick_03, metal_plate.
+
+Sonidos (OpenGameArt, CC0)
+- Disparos de pistola, francotirador y escopeta: paquete "Gunshots" (22 Pistol, 22 Magnum, Black Powder).
+- Golpes (punch, punch2): "37 hits/punches".
+- Pasos (step0-3): "metal_steps".
+- Clavadora: "25 CC0 bang/shot sounds".
+- Cohete, explosión, riel, tesla, disparo enemigo y ambiente: "50 CC0 sci-fi SFX".
+- Explosión 2, sin munición, cambio de arma y golpe pesado: "100 CC0 SFX".
+- Recarga y bombeo de escopeta: "gunreload1" y "shotguncock".
+- Aterrizaje, impacto, eliminación y vidrio: "75 CC0 breaking/falling/hit SFX".
