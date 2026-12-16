@@ -2399,7 +2399,7 @@ function loadAssets(){if(AS.p)return AS.p;const base='assets/',raw={};
   const snd=Promise.all(SFXN.map(n=>fetch(base+'sfx/'+n+'.mp3').then(q=>{if(!q.ok)throw 0;return q.arrayBuffer()}).then(b=>{raw[n]=b}).catch(()=>{})));
   const gl=THREE.GLTFLoader?new THREE.GLTFLoader():null;
   const lg=(k,u)=>gl?new Promise(res=>{try{gl.load(base+u,g=>{AS.gl[k]=g;g.scene.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true;o.userData.keep=1}});res()},undefined,()=>res())}catch(e){res()}}):Promise.resolve();
-  const mods=[lg('robot','models/robot.glb'),lg('eye','models/robot_eye.glb'),lg('ac','models/exterior_aircon_unit/exterior_aircon_unit.gltf'),lg('tank','models/propane_tank/propane_tank.gltf')].concat(Object.keys(GUNF).map(id=>lg('g_'+id,'models/guns/'+GUNF[id]+'.glb')));
+  const mods=[lg('robot','models/robot.json'),lg('eye','models/robot_eye.json'),lg('ac','models/exterior_aircon_unit/exterior_aircon_unit.json'),lg('tank','models/propane_tank/propane_tank.json')].concat(Object.keys(GUNF).map(id=>lg('g_'+id,'models/guns/'+GUNF[id]+'.json')));
   const li=u=>new Promise(res=>{const im=new Image();im.onload=()=>res(im);im.onerror=()=>res(null);im.src=base+u});
   const tex=Promise.all(TEXN.reduce((a,n)=>a.concat(['diff','nor'].map(k=>li('tex/'+n+'_'+k+'.jpg').then(im=>{if(im)AS.img[n+'_'+k]=im}))),[]));
   AS.p=Promise.all([snd,tex].concat(mods)).then(()=>{AS.raw=raw;decodeSfx();prepAssets();AS.done=true}).catch(()=>{AS.done=true});
